@@ -1,0 +1,8 @@
+FITPRO - prototipo PWA privado
+
+Este paquete es un prototipo web, no una aplicación IPA nativa.
+El módulo Entrenador IA es demostrativo y no está conectado a una IA real.
+El peso y las notas se guardan localmente en el navegador de este dispositivo.
+Para instalar desde Safari, primero publica estos archivos en un alojamiento HTTPS.
+Después abre la dirección en Safari > Compartir > Añadir a pantalla de inicio.
+No requiere publicación en App Store.
